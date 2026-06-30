@@ -2,4 +2,3 @@ node_modules/
 .env
 build/
 .dart_tool/
-*.log
